@@ -151,4 +151,4 @@
 4. C3의 R4 판정 (m60 미수렴). (팀notes)
 5. 7절 ⚠️ 개인 문서들이 실제로 남아 있는지 확인.
 
-앞으로의 진행 방향은 [direction.md](direction.md)에 자세히 정리했습니다.
+앞으로의 진행 방향은 [direction/](direction/README.md) 폴더에 날짜별로 정리합니다. 2026-12-30 기준은 [direction/2026-12-30.md](direction/2026-12-30.md).
